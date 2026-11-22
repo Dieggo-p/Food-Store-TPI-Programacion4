@@ -72,7 +72,7 @@ export function CatalogoPage() {
             aria-label="Buscar productos"
             className="w-full rounded-xl border-0 bg-white px-4 py-3 text-stone-900 placeholder:text-stone-400 focus:ring-2 focus:ring-stone-900"
           />
-          <Button type="submit" tamano="lg" className="bg-stone-900 hover:bg-stone-800">
+          <Button type="submit" tamano="lg" variante="dark">
             Buscar
           </Button>
         </form>
@@ -148,8 +148,10 @@ function FiltroChip({ activo, onClick, children }: { activo: boolean; onClick: (
       onClick={onClick}
       aria-pressed={activo}
       className={cn(
-        'rounded-full px-4 py-1.5 text-sm font-medium ring-1 transition-colors',
-        activo ? 'bg-stone-900 text-white ring-stone-900' : 'bg-white text-stone-700 ring-stone-300 hover:bg-stone-100',
+        'rounded-full px-4 py-1.5 text-sm font-medium ring-1 transition-all duration-150 active:scale-[0.97]',
+        activo
+          ? 'bg-stone-900 text-white ring-stone-900 hover:bg-black'
+          : 'bg-white text-stone-700 ring-stone-300 hover:bg-stone-100 hover:text-stone-950 hover:ring-stone-500',
       )}
     >
       {children}

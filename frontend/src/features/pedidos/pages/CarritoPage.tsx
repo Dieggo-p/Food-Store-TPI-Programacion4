@@ -21,7 +21,7 @@ export function CarritoPage() {
           titulo="Tu carrito está vacío"
           descripcion="Agregá productos desde el catálogo para armar tu pedido."
           accion={
-            <Link to="/" className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700">
+            <Link to="/" className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition-all hover:bg-brand-700 hover:shadow-md">
               Ir al catálogo
             </Link>
           }
@@ -36,7 +36,7 @@ export function CarritoPage() {
         titulo="Tu carrito"
         descripcion="El carrito se guarda en este navegador aunque recargues la página."
         acciones={
-          <Button variante="ghost" tamano="sm" onClick={vaciar}>
+          <Button variante="ghostDanger" tamano="sm" onClick={vaciar}>
             Vaciar carrito
           </Button>
         }
@@ -67,11 +67,11 @@ export function CarritoPage() {
           <p className="text-xs text-stone-400">El precio y el stock se confirman al crear el pedido.</p>
           <Link
             to="/checkout"
-            className="block rounded-lg bg-brand-600 px-4 py-3 text-center font-medium text-white hover:bg-brand-700"
+            className="block rounded-lg bg-brand-600 px-4 py-3 text-center font-medium text-white shadow-sm transition-all hover:bg-brand-700 hover:shadow-md active:scale-[0.99]"
           >
             Continuar con el pedido
           </Link>
-          <Link to="/" className="block text-center text-sm text-stone-500 hover:text-stone-800">
+          <Link to="/" className="block text-center text-sm text-stone-500 transition-colors hover:text-stone-900 hover:underline">
             Seguir comprando
           </Link>
         </Card>
@@ -79,6 +79,10 @@ export function CarritoPage() {
     </>
   )
 }
+
+const BOTON_CANTIDAD =
+  'px-3 py-1.5 text-lg transition-colors hover:bg-brand-50 hover:text-brand-700 active:bg-brand-100 ' +
+  'disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-inherit'
 
 function FilaCarrito({ item }: { item: ItemCarrito }) {
   const quitar = useCartStore((s) => s.quitar)
@@ -90,14 +94,14 @@ function FilaCarrito({ item }: { item: ItemCarrito }) {
       <div className="min-w-40 flex-1">
         <p className="font-semibold">{item.nombre}</p>
         <p className="text-sm text-stone-500">{formatearPrecio(item.precio_unitario)} c/u</p>
-        <button type="button" onClick={() => quitar(item.producto_id)} className="mt-1 text-xs text-red-600 hover:underline">
+        <button type="button" onClick={() => quitar(item.producto_id)} className="mt-1 text-xs text-red-600 hover:text-red-700 hover:underline">
           Quitar
         </button>
       </div>
-      <div className="flex items-center rounded-lg ring-1 ring-stone-300">
+      <div className="flex items-center overflow-hidden rounded-lg ring-1 ring-stone-300">
         <button
           type="button"
-          className="px-3 py-1.5 text-lg disabled:opacity-30"
+          className={BOTON_CANTIDAD}
           onClick={() => cambiarCantidad(item.producto_id, item.cantidad - 1)}
           disabled={item.cantidad <= 1}
           aria-label={`Restar una unidad de ${item.nombre}`}
@@ -109,7 +113,7 @@ function FilaCarrito({ item }: { item: ItemCarrito }) {
         </span>
         <button
           type="button"
-          className="px-3 py-1.5 text-lg disabled:opacity-30"
+          className={BOTON_CANTIDAD}
           onClick={() => cambiarCantidad(item.producto_id, item.cantidad + 1)}
           disabled={item.cantidad >= item.stock}
           aria-label={`Sumar una unidad de ${item.nombre}`}

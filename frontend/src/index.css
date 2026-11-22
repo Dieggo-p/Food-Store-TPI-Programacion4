@@ -20,4 +20,12 @@
   h1, h2, h3 {
     @apply font-display text-stone-900;
   }
+  /* Tailwind 4 ya no pone cursor: pointer en los botones: lo restauramos. */
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  label:has(> input[type='radio']),
+  label:has(> input[type='checkbox']),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
 }

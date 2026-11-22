@@ -29,7 +29,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-stone-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-4 py-3">
-        <Link to="/" className="mr-2 flex items-center gap-2">
+        <Link to="/" className="mr-2 flex items-center gap-2 transition-opacity hover:opacity-80">
           <img src="/favicon.svg" alt="" className="size-8" />
           <span className="font-display text-xl font-bold text-stone-900">Food Store</span>
         </Link>
@@ -71,12 +71,12 @@ export function Navbar() {
             </>
           ) : (
             <>
-              <Link to="/login" className="text-sm font-medium text-stone-700 hover:text-brand-700">
+              <Link to="/login" className="rounded-lg px-3 py-2 text-sm font-medium text-stone-700 transition-colors hover:bg-stone-100 hover:text-brand-700">
                 Ingresar
               </Link>
               <Link
                 to="/register"
-                className="rounded-lg bg-brand-600 px-3 py-2 text-sm font-medium text-white hover:bg-brand-700"
+                className="rounded-lg bg-brand-600 px-3 py-2 text-sm font-medium text-white shadow-sm transition-all hover:bg-brand-700 hover:shadow-md"
               >
                 Crear cuenta
               </Link>

@@ -12,7 +12,7 @@ export function UnauthorizedPage() {
         <p className="mt-2 text-sm text-stone-500">No tenés permisos para acceder a esta sección.</p>
         <Link
           to="/"
-          className="mt-6 inline-block rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700"
+          className="mt-6 inline-block rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition-all hover:bg-brand-700 hover:shadow-md"
         >
           Volver al inicio
         </Link>
