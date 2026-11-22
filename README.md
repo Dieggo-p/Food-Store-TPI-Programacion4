@@ -7,7 +7,7 @@ Aplicación web completa para un negocio de comidas: los clientes se registran, 
 | | |
 |---|---|
 | **Alumno** | Diego Pavón |
-| **Repositorio** | https://github.com/TU-USUARIO/food-store](https://github.com/Dieggo-p/Food-Store-TPI-Programacion4 |
+| **Repositorio** | https://github.com/Dieggo-p/Food-Store-TPI-Programacion4 |
 | **Video de demostración** | https://youtu.be/LINK-DEL-VIDEO |
 
 ---
