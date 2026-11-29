@@ -252,6 +252,6 @@ La documentación completa, con todos los schemas, está en `/docs` y `/redoc`.
 
 ## Video de demostración
 
-Link: **https://youtu.be/LINK-DEL-VIDEO**
+Link: https://youtu.be/fbmJNSk7pjs?si=BstuhmUG-hpNWuTE
 
 Contenido: presentación con cámara, registro de un cliente, compra completa, gestión como administrador (avance de estados, stock, usuarios) y cancelación de un pedido con restitución de stock.
