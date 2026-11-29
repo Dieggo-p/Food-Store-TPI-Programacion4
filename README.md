@@ -35,7 +35,7 @@ Aplicación web completa para un negocio de comidas: los clientes se registran, 
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/food-store.git
+git clone https://github.com/Dieggo-p/food-store.git
 cd food-store
 ```
 
